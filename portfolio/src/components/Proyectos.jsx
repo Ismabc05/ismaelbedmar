@@ -60,13 +60,13 @@ function Proyectos() {
       <div className="tarjeta">
         <div className="tarjeta-header">
           <span className="tag">Web</span>
-          <h3>Cine-Total</h3>
+          <h3>Medicitas</h3>
         </div>
 
         <div className="tarjeta-body">
-          <h4>Series y Peliculas</h4>
+          <h4>Gestión de citas médicas</h4>
           <p>
-            Página web donde podras ver información sobre tus peliculas y series
+            Plataforma web donde los usuarios pueden gestionar y reservar citas médicas
           </p>
           <p>
             <strong>Tecnologías:</strong>
@@ -75,7 +75,10 @@ function Proyectos() {
           <div className="tecnologias">
             <span>CSS</span>
             <span>React</span>
-            <span>TypeScript</span>
+            <span>JavaScript</span>
+            <span>ExpressJS</span>
+            <span>NodeJS</span>
+            <span>PostgreSQL</span>
           </div>
         </div>
       </div>

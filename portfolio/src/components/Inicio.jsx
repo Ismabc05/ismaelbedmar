@@ -32,7 +32,7 @@ function Inicio() {
                     <span className="java">JavaScript</span>
                     <span className="react">React</span>
                     <span className="html">ExpressJS</span>
-                    <span className="css">CSS</span>
+                    <span className="css">PostgreSQL</span>
                     <span className="laravel">TypeScript</span>
                     <span className="php">NodeJS</span>
                 </div>
