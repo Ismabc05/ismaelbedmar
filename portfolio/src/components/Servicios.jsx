@@ -45,7 +45,7 @@ function Servicios () {
                         <ul>
                             <li>UI Design</li>
                             <li>UX Research inicial</li>
-                            <li>Wireframes simpless</li>
+                            <li>Wireframes simples</li>
                             <li>Prototipos funcionales</li>
                         </ul>
                     </div>
@@ -65,8 +65,8 @@ function Servicios () {
                         <p>Incluye:</p>
                         <ul>
                             <li>APIs</li>
-                            <li>Node.js básico</li>
-                            <li>Scripts simples</li>
+                            <li>Node.js</li>
+                            <li>Scripts</li>
                             <li>Express.js</li>
                         </ul>
                     </div>
