@@ -66,7 +66,7 @@ function Servicios () {
                         <ul>
                             <li>APIs</li>
                             <li>Node.js</li>
-                            <li>Scripts</li>
+                            <li>NestJs</li>
                             <li>Express.js</li>
                         </ul>
                     </div>
