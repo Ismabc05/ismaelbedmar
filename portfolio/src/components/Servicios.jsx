@@ -24,8 +24,8 @@ function Servicios () {
                         <ul>
                             <li>React</li>
                             <li>API Rest</li>
-                            <li>TypeScript</li>
-                            <li>JavaScript</li>
+                            <li>PostgreSQL</li>
+                            <li>Progressive Web Apps</li>
                         </ul>
                     </div>
                     <p className="solicitar-info" onClick={() => {

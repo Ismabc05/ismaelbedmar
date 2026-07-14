@@ -31,8 +31,6 @@ function Inicio() {
                 <div className="contenedor-aptitudes">
                     <span className="java">JavaScript</span>
                     <span className="react">React</span>
-                    <span className="html">ExpressJS</span>
-                    <span className="expressjs">NestJS</span>
                     <span className="postgresql">PostgreSQL</span>
                     <span className="laravel">TypeScript</span>
                     <span className="nodejs">NodeJS</span>
