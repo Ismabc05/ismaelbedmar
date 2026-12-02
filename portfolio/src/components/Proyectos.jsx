@@ -36,14 +36,14 @@ function Proyectos() {
 
         <div className="tarjeta">
           <div className="tarjeta-header">
-            <span className="tag">Juego</span>
-            <h3>Mokepon</h3>
+            <span className="tag">Web</span>
+            <h3>Nuvé</h3>
           </div>
 
           <div className="tarjeta-body">
-            <h4>Juego Web</h4>
+            <h4>Tienda de ropa</h4>
             <p>
-              Juego inspirado en Pokémon con combates y selección de personajes.
+              Aplicación web de venta de ropa con catálogo y carrito de compras.
             </p>
             <p>
               <strong>Tecnologías:</strong>
@@ -52,7 +52,10 @@ function Proyectos() {
             <div className="tecnologias">
               <span>HTML</span>
               <span>CSS</span>
-              <span>JavaScript</span>
+              <span>React</span>
+              <span>NestJS</span>
+              <span>NodeJS</span>
+              <span>PostgreSQL</span>
             </div>
           </div>
       </div>
